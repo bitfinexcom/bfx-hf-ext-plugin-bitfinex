@@ -1,6 +1,6 @@
 {
   "name": "bfx-hf-ext-plugin-bitfinex",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Bitfinex exchange plugin for the Honey Framework",
   "license": "Apache-2.0",
   "author": "Bitfinex",
@@ -43,7 +43,7 @@
     "promise-throttle": "^1.0.0"
   },
   "devDependencies": {
-    "bfx-hf-models": "git+https://github.com/bitfinexcom/bfx-hf-models.git#v2.4.0",
+    "bfx-hf-models": "git+https://github.com/bitfinexcom/bfx-hf-models.git#v4.0.1",
     "bfx-hf-models-adapter-lowdb": "git+https://github.com/bitfinexcom/bfx-hf-models-adapter-lowdb.git#v1.0.5",
     "chai": "^4.2.0",
     "istanbul": "^0.4.5",
