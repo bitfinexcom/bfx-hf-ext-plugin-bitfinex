@@ -34,7 +34,7 @@
     "bfx-api-node-plugin-managed-candles": "^1.0.0",
     "bfx-api-node-plugin-managed-ob": "^1.0.3",
     "bfx-api-node-plugin-wd": "^1.0.0",
-    "bfx-api-node-rest": "^4.1.2",
+    "bfx-api-node-rest": "^8.0.0",
     "bfx-hf-util": "git+https://github.com/bitfinexcom/bfx-hf-util.git#v1.0.12",
     "bluebird": "^3.5.5",
     "debug": "^4.1.1",
